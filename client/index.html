@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go Game (GTP)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Go Game vs GNU Go</h1>
+        <div class="controls">
+            <button id="newGameBtn">New Game</button>
+            <span id="turnIndicator">Black's Turn</span>
+        </div>
+        <div id="board-container">
+            <canvas id="goBoard" width="600" height="600"></canvas>
+        </div>
+        <div id="log"></div>
+    </div>
+    <script src="js/board.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
