@@ -47,10 +47,14 @@ The server application is responsible for managing the game state and handling A
 
 To run the server, you need to install the required Python dependencies. You can do this by running:
 
-```
+```bash
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
-
+## npm dependency
+```bash
+export ELECTRON_MIRROR="https://npmmirror.com/mirrors/electron/"
+```
 ## Usage
 
 1. Start the server by running `python server/app.py`.
