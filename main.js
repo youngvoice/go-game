@@ -27,9 +27,9 @@ function createWindow() {
 
 function startFlask() {
   console.log("Starting Flask server...");
-  // Try to use the system python or one from venv if available
-  // Assuming 'python3' is in path and has necessary dependencies
-  flaskProcess = spawn('python3', ['server/app.py'], {
+  const venvPython = path.join(__dirname, '.venv', 'bin', 'python');
+  const pythonCmd = process.env.PYTHON || venvPython;
+  flaskProcess = spawn(pythonCmd, ['server/app.py'], {
     cwd: __dirname,
     stdio: 'inherit'
   });

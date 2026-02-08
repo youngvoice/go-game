@@ -57,10 +57,11 @@ export ELECTRON_MIRROR="https://npmmirror.com/mirrors/electron/"
 ```
 ## Usage
 
-1. Start the server by running `python server/app.py`.
-2. Open the client application by navigating to `client/index.html` in your web browser.
-3. Enjoy playing Go against another player or an AI!
-
+run from the repo root
+```bash
+source .venv/bin/activate
+npm start
+```
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a pull request or open an issue for any suggestions or improvements.
