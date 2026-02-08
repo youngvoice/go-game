@@ -1,0 +1,16 @@
+{
+  "name": "go-board-game",
+  "version": "1.0.0",
+  "description": "This project is a web-based implementation of the classic board game Go (Weiqi/Baduk). It features a client-server architecture where the client handles the user interface and the server manages the game logic and AI interactions.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^40.1.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
